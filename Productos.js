@@ -1,4 +1,15 @@
 import fs from 'fs';
+function leerArchivo(archivo){
+    fs.readFile(archivo, 'utf8', (err, data) => {
+        if (err) {
+            console.error(err);
+            return;
+        }
+        const objeto = JSON.parse(data);
+        console.log(objeto);
+    });
+}
+
 function agregarProducto(nombre, precio)
 {
     fs.readFile('productos.json', 'utf8', (err, data) => {
@@ -17,4 +28,6 @@ function agregarProducto(nombre, precio)
 })
 }
 
-export {agregarProducto}
+
+
+export {agregarProducto, leerArchivo}

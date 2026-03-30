@@ -1,9 +1,8 @@
-import {leerArchivo} from "./leerArchivo.js"
-import {agregarProducto} from "./agregarProducto.js"
-import {fechaActual} from "./Fecha.js"
-import {obtenerPais} from "./obtenerPais.js"
+import {leerArchivo, agregarProducto} from "./Productos.js"
+import {fechaActual} from "./Fechas.js"
+import {obtenerPais} from "./Paises.js"
 
-/* leerArchivo('productos.json')
-agregarProducto('Televisión 85 pulgadas', 2000000)
-fechaActual() */
+//leerArchivo('./productos.json')
+//agregarProducto('Televisión 85 pulgadas', 2000000)
+//fechaActual() 
 obtenerPais("Israel")
