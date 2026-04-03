@@ -123,5 +123,15 @@
     "id": 25,
     "nombre": "Televisión 85 pulgadas",
     "precio": 2000000
+  },
+  {
+    "id": 26,
+    "nombre": "Televisión 85 pulgadas",
+    "precio": 2000000
+  },
+  {
+    "id": 27,
+    "nombre": "Televisión 85 pulgadas",
+    "precio": 2000000
   }
 ]

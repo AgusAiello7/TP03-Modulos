@@ -27,7 +27,31 @@ function agregarProducto(nombre, precio)
 })
 })
 }
+function buscarProducto(nombre) {
+    fs.readFile('productos.json', 'utf8', (err, data) => {
+        if (err) {
+            console.error('Error leyendo el archivo:', err);
+            return;
+        }
 
+        let productos;
+        try {
+            productos = JSON.parse(data);
+        } catch (parseError) {
+            console.error('Error:', parseError);
+            return;
+        }
 
+        const producto = productos.find(p => p.nombre && p.nombre.toLowerCase() === nombre.toLowerCase());
 
-export {agregarProducto, leerArchivo}
+        if (producto) {
+            console.log('Producto encontrado');
+            console.log('Nombre:', producto.nombre);
+            console.log('Precio:', producto.precio);
+        } else {
+            console.log('Producto no encontrado');
+        }
+    });
+}
+
+export {agregarProducto, leerArchivo, buscarProducto}
