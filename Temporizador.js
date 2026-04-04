@@ -8,7 +8,6 @@ const intervalo = setInterval(() => {
     clearInterval(intervalo);
     console.log("Fin del contador");
   }
-
   contador += 1;
 }, 1000);
 }
